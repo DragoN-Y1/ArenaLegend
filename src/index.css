@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 36 17% 8%;
+  --foreground: 42 40% 91%;
+  --card: 32 19% 11%;
+  --card-foreground: 42 40% 91%;
+  --popover: 32 19% 11%;
+  --popover-foreground: 42 40% 91%;
+  --primary: 72 100% 62%;
+  --primary-foreground: 36 17% 8%;
+  --secondary: 32 19% 14%;
+  --secondary-foreground: 42 40% 91%;
+  --muted: 32 19% 14%;
+  --muted-foreground: 38 16% 58%;
+  --accent: 72 100% 62%;
+  --accent-foreground: 36 17% 8%;
+  --destructive: 349 100% 67%;
+  --destructive-foreground: 36 17% 8%;
+  --border: 33 20% 19%;
+  --input: 33 20% 19%;
+  --ring: 72 100% 62%;
+  --radius: 0.75rem;
+
+  --arena-bg: #16130f;
+  --arena-surface: #1f1a14;
+  --arena-surface2: #2a231a;
+  --arena-line: #3a3226;
+  --arena-ink: #f2ecdf;
+  --arena-muted: #a89b85;
+  --arena-acid: #d8ff3e;
+  --arena-acid-dim: #a9c92b;
+  --arena-danger: #ff5c7a;
+}
+
+body {
+  background:
+    radial-gradient(1200px 500px at 80% -10%, rgba(216, 255, 62, 0.05), transparent),
+    var(--arena-bg);
+  color: var(--arena-ink);
+}
+
+::selection {
+  background: var(--arena-acid);
+  color: #16130f;
+}
